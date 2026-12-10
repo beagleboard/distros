@@ -74,6 +74,12 @@
   },
   "os_list": [
     {
+      "name": "Debian 13 Images",
+      "description": "These are Debian 13 (Trixie) Images",
+      "icon": "https://media.githubusercontent.com/media/beagleboard/bb-imager-rs/refs/heads/main/assets/os/debian.png",
+      "subitems": null
+    },
+    {
       "name": "BeagleY-AI Debian 13 v7.3.x-k3 XFCE 2026-11-24",
       "description": "Debian 13 (Trixie) with the Xfce Desktop for BeagleY-AI based on TI AM67A (J722S) processor running linux 7.3.",
       "icon": "https://media.githubusercontent.com/media/beagleboard/bb-imager-rs/refs/heads/main/assets/os/debian.png",

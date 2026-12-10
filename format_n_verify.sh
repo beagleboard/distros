@@ -24,7 +24,6 @@ run_bookworm_img () {
 	fi
 }
 
-
 run_img () {
 	if [ -f ./device/${device}/xfce-lts-73.yml ] ; then
 		cat ./device/${device}/xfce-lts-73.yml | sed 's/^/  /' >> ./id.yml
@@ -149,6 +148,11 @@ device="beaglev-fire" ; run_id
 device="beagle-am335" ; run_id
 
 echo "os_list:" >> ./id.yml
+
+echo "  - name: Debian 13 Images" >> ./id.yml
+echo "    description: These are Debian 13 (Trixie) Images" >> ./id.yml
+echo "    icon: https://media.githubusercontent.com/media/beagleboard/bb-imager-rs/refs/heads/main/assets/os/debian.png" >> ./id.yml
+echo "    subitems:" >> ./id.yml
 
 device="beagle-am67" ; run_img
 device="beagle-am62" ; run_img
