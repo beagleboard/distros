@@ -24,6 +24,7 @@ run_bookworm_img () {
 	fi
 }
 
+
 run_img () {
 	if [ -f ./device/${device}/xfce-lts-73.yml ] ; then
 		cat ./device/${device}/xfce-lts-73.yml | sed 's/^/  /' >> ./id.yml
@@ -93,6 +94,9 @@ run_img () {
 		cat ./device/${device}/base-stable.yml | sed 's/^/  /' >> ./id.yml
 		echo "" >> ./id.yml
 	fi
+}
+
+run_ti_img () {
 	if [ -f ./device/${device}/ti-edgeai.yml ] ; then
 		cat ./device/${device}/ti-edgeai.yml | sed 's/^/  /' >> ./id.yml
 		echo "" >> ./id.yml
@@ -159,6 +163,13 @@ echo "    icon: https://media.githubusercontent.com/media/beagleboard/bb-imager-
 echo "    subitems:" >> ./id.yml
 
 device="beagle-am335" ; run_bookworm_img
+
+echo "  - name: Community Created TI SDK Images" >> ./id.yml
+echo "    description: Community Created TI SDK Images" >> ./id.yml
+echo "    icon: https://media.githubusercontent.com/media/beagleboard/bb-imager-rs/refs/heads/main/assets/os/debian.png" >> ./id.yml
+echo "    subitems:" >> ./id.yml
+
+device="beagle-am67" ; run_ti_img
 
 #echo "  - name: eMMC Flashing (other)" >> ./id.yml
 #echo "    description: These images will Flash the onboard eMMC on first bootup" >> ./id.yml
