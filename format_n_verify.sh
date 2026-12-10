@@ -5,25 +5,6 @@ run_id () {
 	echo "" >> ./id.yml
 }
 
-run_bookworm_img () {
-	if [ -f ./device/${device}/old-base-compat.yml ] ; then
-		cat ./device/${device}/old-base-compat.yml | sed 's/^/  /' >> ./id.yml
-		echo "" >> ./id.yml
-	fi
-	if [ -f ./device/${device}/old-base-lts-618.yml ] ; then
-		cat ./device/${device}/old-base-lts-618.yml | sed 's/^/  /' >> ./id.yml
-		echo "" >> ./id.yml
-	fi
-	if [ -f ./device/${device}/old-base-lts-612.yml ] ; then
-		cat ./device/${device}/old-base-lts-612.yml | sed 's/^/  /' >> ./id.yml
-		echo "" >> ./id.yml
-	fi
-	if [ -f ./device/${device}/old-base-stable.yml ] ; then
-		cat ./device/${device}/old-base-stable.yml | sed 's/^/  /' >> ./id.yml
-		echo "" >> ./id.yml
-	fi
-}
-
 run_img () {
 	if [ -f ./device/${device}/xfce-lts-73.yml ] ; then
 		cat ./device/${device}/xfce-lts-73.yml | sed 's/^/  /' >> ./id.yml
@@ -95,9 +76,28 @@ run_img () {
 	fi
 }
 
+run_bookworm_img () {
+	if [ -f ./device/${device}/old-base-compat.yml ] ; then
+		cat ./device/${device}/old-base-compat.yml | sed 's/^/    /' >> ./id.yml
+		echo "" >> ./id.yml
+	fi
+	if [ -f ./device/${device}/old-base-lts-618.yml ] ; then
+		cat ./device/${device}/old-base-lts-618.yml | sed 's/^/    /' >> ./id.yml
+		echo "" >> ./id.yml
+	fi
+	if [ -f ./device/${device}/old-base-lts-612.yml ] ; then
+		cat ./device/${device}/old-base-lts-612.yml | sed 's/^/    /' >> ./id.yml
+		echo "" >> ./id.yml
+	fi
+	if [ -f ./device/${device}/old-base-stable.yml ] ; then
+		cat ./device/${device}/old-base-stable.yml | sed 's/^/    /' >> ./id.yml
+		echo "" >> ./id.yml
+	fi
+}
+
 run_ti_img () {
 	if [ -f ./device/${device}/ti-edgeai.yml ] ; then
-		cat ./device/${device}/ti-edgeai.yml | sed 's/^/  /' >> ./id.yml
+		cat ./device/${device}/ti-edgeai.yml | sed 's/^/    /' >> ./id.yml
 		echo "" >> ./id.yml
 	fi
 }

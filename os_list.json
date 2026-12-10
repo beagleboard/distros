@@ -436,82 +436,84 @@
       "name": "Debian 12 Images",
       "description": "These are Debian 12 (Bookworm) Images",
       "icon": "https://media.githubusercontent.com/media/beagleboard/bb-imager-rs/refs/heads/main/assets/os/debian.png",
-      "subitems": null
-    },
-    {
-      "name": "BeagleBone Black Debian 12 v5.10.x-ti (Old Compatible) 2026-11-24",
-      "description": "Debian 12 (Bookworm) with no desktop environment for BeagleBone Black based on TI AM335x processor",
-      "icon": "https://media.githubusercontent.com/media/beagleboard/bb-imager-rs/refs/heads/main/assets/os/debian.png",
-      "url": "https://files.beagle.cc/file/beagleboard-public-2021/images/am335x-debian-12.15-base-v5.10-ti-armhf-2026-11-24-4gb.img.xz",
-      "bmap": "https://raw.githubusercontent.com/beagleboard/distros/refs/heads/main/bmap-temp/am335x-debian-12.15-base-v5.10-ti-armhf-2026-11-24-4gb.bmap",
-      "sbom": "https://raw.githubusercontent.com/beagleboard/sbom-archive/refs/heads/main/sbom/am335x-debian-12.15-base-v5.10-ti-armhf-2026-11-24-4gb.syft.spdx.json.xz",
-      "extract_size": 3774873600,
-      "extract_sha256": "7b47eae4281736b3c01a639eca3bd925cf09aa649899a9739a7d462cec51b9e0",
-      "image_download_size": 373966064,
-      "image_download_sha256": "efb217394b2ff40ca506604c466e21c97b793840212bc7e5b5553de2a3781ea5",
-      "release_date": "2026-11-24",
-      "init_format": "sysconf",
-      "devices": [
-        "beagle-am335",
-        "recommended"
-      ]
-    },
-    {
-      "name": "BeagleBone Black Debian 12 v6.18.x 2026-11-24",
-      "description": "Debian 12 (Bookworm) with no desktop environment for BeagleBone Black based on TI AM335x processor running linux 6.18, mainline support till Dec, 2028.",
-      "icon": "https://media.githubusercontent.com/media/beagleboard/bb-imager-rs/refs/heads/main/assets/os/debian.png",
-      "url": "https://files.beagle.cc/file/beagleboard-public-2021/images/am335x-debian-12.15-base-v6.18-armhf-2026-11-24-4gb.img.xz",
-      "bmap": "https://raw.githubusercontent.com/beagleboard/distros/refs/heads/main/bmap-temp/am335x-debian-12.15-base-v6.18-armhf-2026-11-24-4gb.bmap",
-      "sbom": "https://raw.githubusercontent.com/beagleboard/sbom-archive/refs/heads/main/sbom/am335x-debian-12.15-base-v6.18-armhf-2026-11-24-4gb.syft.spdx.json.xz",
-      "extract_size": 3774873600,
-      "extract_sha256": "c1ffcdd048a627c11eb7693236f2149e105994383b12202a33a1601133d52b4b",
-      "image_download_size": 383621580,
-      "image_download_sha256": "02373262df041db821fd86f3379c4bf2b0f6d2a11f61bfd496754750ffe9e7ca",
-      "release_date": "2026-11-24",
-      "init_format": "sysconf",
-      "devices": [
-        "beagle-am335",
-        "recommended"
-      ]
-    },
-    {
-      "name": "BeagleBone Black Debian 12 v6.12.x 2026-11-24",
-      "description": "Debian 12 (Bookworm) with no desktop environment for BeagleBone Black based on TI AM335x processor running linux 6.12, mainline support till Dec, 2028.",
-      "icon": "https://media.githubusercontent.com/media/beagleboard/bb-imager-rs/refs/heads/main/assets/os/debian.png",
-      "url": "https://files.beagle.cc/file/beagleboard-public-2021/images/am335x-debian-12.15-base-v6.12-armhf-2026-11-24-4gb.img.xz",
-      "bmap": "https://raw.githubusercontent.com/beagleboard/distros/refs/heads/main/bmap-temp/am335x-debian-12.15-base-v6.12-armhf-2026-11-24-4gb.bmap",
-      "sbom": "https://raw.githubusercontent.com/beagleboard/sbom-archive/refs/heads/main/sbom/am335x-debian-12.15-base-v6.12-armhf-2026-11-24-4gb.syft.spdx.json.xz",
-      "extract_size": 3774873600,
-      "extract_sha256": "df503dae56fc4a19be5b376e0719a21847111931a75037f45cadb55769141e66",
-      "image_download_size": 382398160,
-      "image_download_sha256": "83420988e694bac29b32e98c0e08a20c1886a7deb527ac2356a12644e9084531",
-      "release_date": "2026-11-24",
-      "init_format": "sysconf",
-      "devices": [
-        "beagle-am335",
-        "recommended"
+      "subitems": [
+        {
+          "name": "BeagleBone Black Debian 12 v5.10.x-ti (Old Compatible) 2026-11-24",
+          "description": "Debian 12 (Bookworm) with no desktop environment for BeagleBone Black based on TI AM335x processor",
+          "icon": "https://media.githubusercontent.com/media/beagleboard/bb-imager-rs/refs/heads/main/assets/os/debian.png",
+          "url": "https://files.beagle.cc/file/beagleboard-public-2021/images/am335x-debian-12.15-base-v5.10-ti-armhf-2026-11-24-4gb.img.xz",
+          "bmap": "https://raw.githubusercontent.com/beagleboard/distros/refs/heads/main/bmap-temp/am335x-debian-12.15-base-v5.10-ti-armhf-2026-11-24-4gb.bmap",
+          "sbom": "https://raw.githubusercontent.com/beagleboard/sbom-archive/refs/heads/main/sbom/am335x-debian-12.15-base-v5.10-ti-armhf-2026-11-24-4gb.syft.spdx.json.xz",
+          "extract_size": 3774873600,
+          "extract_sha256": "7b47eae4281736b3c01a639eca3bd925cf09aa649899a9739a7d462cec51b9e0",
+          "image_download_size": 373966064,
+          "image_download_sha256": "efb217394b2ff40ca506604c466e21c97b793840212bc7e5b5553de2a3781ea5",
+          "release_date": "2026-11-24",
+          "init_format": "sysconf",
+          "devices": [
+            "beagle-am335",
+            "recommended"
+          ]
+        },
+        {
+          "name": "BeagleBone Black Debian 12 v6.18.x 2026-11-24",
+          "description": "Debian 12 (Bookworm) with no desktop environment for BeagleBone Black based on TI AM335x processor running linux 6.18, mainline support till Dec, 2028.",
+          "icon": "https://media.githubusercontent.com/media/beagleboard/bb-imager-rs/refs/heads/main/assets/os/debian.png",
+          "url": "https://files.beagle.cc/file/beagleboard-public-2021/images/am335x-debian-12.15-base-v6.18-armhf-2026-11-24-4gb.img.xz",
+          "bmap": "https://raw.githubusercontent.com/beagleboard/distros/refs/heads/main/bmap-temp/am335x-debian-12.15-base-v6.18-armhf-2026-11-24-4gb.bmap",
+          "sbom": "https://raw.githubusercontent.com/beagleboard/sbom-archive/refs/heads/main/sbom/am335x-debian-12.15-base-v6.18-armhf-2026-11-24-4gb.syft.spdx.json.xz",
+          "extract_size": 3774873600,
+          "extract_sha256": "c1ffcdd048a627c11eb7693236f2149e105994383b12202a33a1601133d52b4b",
+          "image_download_size": 383621580,
+          "image_download_sha256": "02373262df041db821fd86f3379c4bf2b0f6d2a11f61bfd496754750ffe9e7ca",
+          "release_date": "2026-11-24",
+          "init_format": "sysconf",
+          "devices": [
+            "beagle-am335",
+            "recommended"
+          ]
+        },
+        {
+          "name": "BeagleBone Black Debian 12 v6.12.x 2026-11-24",
+          "description": "Debian 12 (Bookworm) with no desktop environment for BeagleBone Black based on TI AM335x processor running linux 6.12, mainline support till Dec, 2028.",
+          "icon": "https://media.githubusercontent.com/media/beagleboard/bb-imager-rs/refs/heads/main/assets/os/debian.png",
+          "url": "https://files.beagle.cc/file/beagleboard-public-2021/images/am335x-debian-12.15-base-v6.12-armhf-2026-11-24-4gb.img.xz",
+          "bmap": "https://raw.githubusercontent.com/beagleboard/distros/refs/heads/main/bmap-temp/am335x-debian-12.15-base-v6.12-armhf-2026-11-24-4gb.bmap",
+          "sbom": "https://raw.githubusercontent.com/beagleboard/sbom-archive/refs/heads/main/sbom/am335x-debian-12.15-base-v6.12-armhf-2026-11-24-4gb.syft.spdx.json.xz",
+          "extract_size": 3774873600,
+          "extract_sha256": "df503dae56fc4a19be5b376e0719a21847111931a75037f45cadb55769141e66",
+          "image_download_size": 382398160,
+          "image_download_sha256": "83420988e694bac29b32e98c0e08a20c1886a7deb527ac2356a12644e9084531",
+          "release_date": "2026-11-24",
+          "init_format": "sysconf",
+          "devices": [
+            "beagle-am335",
+            "recommended"
+          ]
+        }
       ]
     },
     {
       "name": "Community Created TI SDK Images",
       "description": "Community Created TI SDK Images",
       "icon": "https://media.githubusercontent.com/media/beagleboard/bb-imager-rs/refs/heads/main/assets/os/debian.png",
-      "subitems": null
-    },
-    {
-      "name": "BeagleY-AI TI SDK Edge AI 11.00.00.08",
-      "description": "TI Edge AI image for BeagleY-AI with AI demos, hardware acceleration, and ISP support",
-      "icon": "https://media.githubusercontent.com/media/beagleboard/bb-imager-rs/refs/heads/main/assets/os/debian.png",
-      "url": "https://files.beagle.cc/file/beagleboard-public-2021/images/beagley-ai-edge-ai-11.00.00.08-2025-09-06.img.xz",
-      "extract_size": 10645280051,
-      "extract_sha256": "c24e4285cc939d6d05bf6e933fbaccaec4a78cd7d29b313983b5c6d36805b390",
-      "image_download_size": 1163142700,
-      "image_download_sha256": "15590838f83501a636364199da2f1bf7cda501bbdc918c64beb36f18a92604e6",
-      "release_date": "2025-09-06",
-      "init_format": "none",
-      "devices": [
-        "beagle-am67",
-        "recommended"
+      "subitems": [
+        {
+          "name": "BeagleY-AI TI SDK Edge AI 11.00.00.08",
+          "description": "TI Edge AI image for BeagleY-AI with AI demos, hardware acceleration, and ISP support",
+          "icon": "https://media.githubusercontent.com/media/beagleboard/bb-imager-rs/refs/heads/main/assets/os/debian.png",
+          "url": "https://files.beagle.cc/file/beagleboard-public-2021/images/beagley-ai-edge-ai-11.00.00.08-2025-09-06.img.xz",
+          "extract_size": 10645280051,
+          "extract_sha256": "c24e4285cc939d6d05bf6e933fbaccaec4a78cd7d29b313983b5c6d36805b390",
+          "image_download_size": 1163142700,
+          "image_download_sha256": "15590838f83501a636364199da2f1bf7cda501bbdc918c64beb36f18a92604e6",
+          "release_date": "2025-09-06",
+          "init_format": "none",
+          "devices": [
+            "beagle-am67",
+            "recommended"
+          ]
+        }
       ]
     }
   ]
