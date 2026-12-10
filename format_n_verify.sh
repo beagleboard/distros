@@ -5,6 +5,25 @@ run_id () {
 	echo "" >> ./id.yml
 }
 
+run_bookworm_img () {
+	if [ -f ./device/${device}/old-base-compat.yml ] ; then
+		cat ./device/${device}/old-base-compat.yml | sed 's/^/  /' >> ./id.yml
+		echo "" >> ./id.yml
+	fi
+	if [ -f ./device/${device}/old-base-lts-618.yml ] ; then
+		cat ./device/${device}/old-base-lts-618.yml | sed 's/^/  /' >> ./id.yml
+		echo "" >> ./id.yml
+	fi
+	if [ -f ./device/${device}/old-base-lts-612.yml ] ; then
+		cat ./device/${device}/old-base-lts-612.yml | sed 's/^/  /' >> ./id.yml
+		echo "" >> ./id.yml
+	fi
+	if [ -f ./device/${device}/old-base-stable.yml ] ; then
+		cat ./device/${device}/old-base-stable.yml | sed 's/^/  /' >> ./id.yml
+		echo "" >> ./id.yml
+	fi
+}
+
 run_img () {
 	if [ -f ./device/${device}/xfce-lts-73.yml ] ; then
 		cat ./device/${device}/xfce-lts-73.yml | sed 's/^/  /' >> ./id.yml
@@ -78,22 +97,6 @@ run_img () {
 		cat ./device/${device}/ti-edgeai.yml | sed 's/^/  /' >> ./id.yml
 		echo "" >> ./id.yml
 	fi
-	if [ -f ./device/${device}/old-base-compat.yml ] ; then
-		cat ./device/${device}/old-base-compat.yml | sed 's/^/  /' >> ./id.yml
-		echo "" >> ./id.yml
-	fi
-	if [ -f ./device/${device}/old-base-lts-618.yml ] ; then
-		cat ./device/${device}/old-base-lts-618.yml | sed 's/^/  /' >> ./id.yml
-		echo "" >> ./id.yml
-	fi
-	if [ -f ./device/${device}/old-base-lts-612.yml ] ; then
-		cat ./device/${device}/old-base-lts-612.yml | sed 's/^/  /' >> ./id.yml
-		echo "" >> ./id.yml
-	fi
-	if [ -f ./device/${device}/old-base-stable.yml ] ; then
-		cat ./device/${device}/old-base-stable.yml | sed 's/^/  /' >> ./id.yml
-		echo "" >> ./id.yml
-	fi
 }
 
 run_flasher_img () {
@@ -149,6 +152,13 @@ device="pocketbeagle2-am62" ; run_img
 device="beagle-tda4vm" ; run_img
 device="beagle-am335" ; run_img
 device="beaglev-fire" ; run_img
+
+echo "  - name: Debian 12 Images" >> ./id.yml
+echo "    description: These are Debian 12 (Bookworm) Images" >> ./id.yml
+echo "    icon: https://media.githubusercontent.com/media/beagleboard/bb-imager-rs/refs/heads/main/assets/os/debian.png" >> ./id.yml
+echo "    subitems:" >> ./id.yml
+
+device="beagle-am335" ; run_bookworm_img
 
 #echo "  - name: eMMC Flashing (other)" >> ./id.yml
 #echo "    description: These images will Flash the onboard eMMC on first bootup" >> ./id.yml
