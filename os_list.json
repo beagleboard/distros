@@ -74,6 +74,12 @@
   },
   "os_list": [
     {
+      "name": "Debian 13 Images",
+      "description": "These are Debian 13 (Trixie) Images",
+      "icon": "https://media.githubusercontent.com/media/beagleboard/bb-imager-rs/refs/heads/main/assets/os/debian.png",
+      "subitems": null
+    },
+    {
       "name": "BeagleY-AI Debian 13 v7.3.x-k3 XFCE 2026-11-24",
       "description": "Debian 13 (Trixie) with the Xfce Desktop for BeagleY-AI based on TI AM67A (J722S) processor running linux 7.3.",
       "icon": "https://media.githubusercontent.com/media/beagleboard/bb-imager-rs/refs/heads/main/assets/os/debian.png",
@@ -104,22 +110,6 @@
       "image_download_sha256": "b4b4e2b58c915de0a1af1b10fa799921bdf891e5275a375d812ab95bd471a108",
       "release_date": "2026-11-24",
       "init_format": "sysconf",
-      "devices": [
-        "beagle-am67",
-        "recommended"
-      ]
-    },
-    {
-      "name": "BeagleY-AI TI SDK Edge AI 11.00.00.08",
-      "description": "TI Edge AI image for BeagleY-AI with AI demos, hardware acceleration, and ISP support",
-      "icon": "https://media.githubusercontent.com/media/beagleboard/bb-imager-rs/refs/heads/main/assets/os/debian.png",
-      "url": "https://files.beagle.cc/file/beagleboard-public-2021/images/beagley-ai-edge-ai-11.00.00.08-2025-09-06.img.xz",
-      "extract_size": 10645280051,
-      "extract_sha256": "c24e4285cc939d6d05bf6e933fbaccaec4a78cd7d29b313983b5c6d36805b390",
-      "image_download_size": 1163142700,
-      "image_download_sha256": "15590838f83501a636364199da2f1bf7cda501bbdc918c64beb36f18a92604e6",
-      "release_date": "2025-09-06",
-      "init_format": "none",
       "devices": [
         "beagle-am67",
         "recommended"
@@ -432,6 +422,29 @@
       ]
     },
     {
+      "name": "BeagleV-Fire Debian 13 v6.12.x",
+      "description": "Debian 13 (Trixie) with no desktop environment for BeagleV-Fire based on Microchip Polarfire MPFS025T SoC FPGA running Microchip's linux 6.12",
+      "icon": "https://media.githubusercontent.com/media/beagleboard/bb-imager-rs/refs/heads/main/assets/os/debian.png",
+      "url": "https://files.beagle.cc/file/beagleboard-public-2021/images/beaglev-fire-debian-13-iot-v6.12-riscv64-2026-07-25-4gb.img.xz",
+      "bmap": "https://raw.githubusercontent.com/beagleboard/distros/refs/heads/main/bmap-temp/beaglev-fire-debian-13-iot-v6.12-riscv64-2026-07-25-4gb.bmap",
+      "extract_size": 2441723904,
+      "extract_sha256": "40e872e6f943ca37b8ee4ad9bcc4c30d02dd30faddb112054564b4fc67dd8043",
+      "image_download_size": 450760244,
+      "image_download_sha256": "e1ff7ad1ca73c1ce1d22cdb516ed1bd8536f8d3e017727d56ce66006824e2db9",
+      "release_date": "2026-07-25",
+      "init_format": "sysconf",
+      "devices": [
+        "beaglev-fire",
+        "recommended"
+      ]
+    },
+    {
+      "name": "Debian 12 Images",
+      "description": "These are Debian 12 (Bookworm) Images",
+      "icon": "https://media.githubusercontent.com/media/beagleboard/bb-imager-rs/refs/heads/main/assets/os/debian.png",
+      "subitems": null
+    },
+    {
       "name": "BeagleBone Black Debian 12 v5.10.x-ti (Old Compatible) 2026-11-24",
       "description": "Debian 12 (Bookworm) with no desktop environment for BeagleBone Black based on TI AM335x processor",
       "icon": "https://media.githubusercontent.com/media/beagleboard/bb-imager-rs/refs/heads/main/assets/os/debian.png",
@@ -486,19 +499,24 @@
       ]
     },
     {
-      "name": "BeagleV-Fire Debian 13 v6.12.x",
-      "description": "Debian 13 (Trixie) with no desktop environment for BeagleV-Fire based on Microchip Polarfire MPFS025T SoC FPGA running Microchip's linux 6.12",
+      "name": "Community Created TI SDK Images",
+      "description": "Community Created TI SDK Images",
       "icon": "https://media.githubusercontent.com/media/beagleboard/bb-imager-rs/refs/heads/main/assets/os/debian.png",
-      "url": "https://files.beagle.cc/file/beagleboard-public-2021/images/beaglev-fire-debian-13-iot-v6.12-riscv64-2026-07-25-4gb.img.xz",
-      "bmap": "https://raw.githubusercontent.com/beagleboard/distros/refs/heads/main/bmap-temp/beaglev-fire-debian-13-iot-v6.12-riscv64-2026-07-25-4gb.bmap",
-      "extract_size": 2441723904,
-      "extract_sha256": "40e872e6f943ca37b8ee4ad9bcc4c30d02dd30faddb112054564b4fc67dd8043",
-      "image_download_size": 450760244,
-      "image_download_sha256": "e1ff7ad1ca73c1ce1d22cdb516ed1bd8536f8d3e017727d56ce66006824e2db9",
-      "release_date": "2026-07-25",
-      "init_format": "sysconf",
+      "subitems": null
+    },
+    {
+      "name": "BeagleY-AI TI SDK Edge AI 11.00.00.08",
+      "description": "TI Edge AI image for BeagleY-AI with AI demos, hardware acceleration, and ISP support",
+      "icon": "https://media.githubusercontent.com/media/beagleboard/bb-imager-rs/refs/heads/main/assets/os/debian.png",
+      "url": "https://files.beagle.cc/file/beagleboard-public-2021/images/beagley-ai-edge-ai-11.00.00.08-2025-09-06.img.xz",
+      "extract_size": 10645280051,
+      "extract_sha256": "c24e4285cc939d6d05bf6e933fbaccaec4a78cd7d29b313983b5c6d36805b390",
+      "image_download_size": 1163142700,
+      "image_download_sha256": "15590838f83501a636364199da2f1bf7cda501bbdc918c64beb36f18a92604e6",
+      "release_date": "2025-09-06",
+      "init_format": "none",
       "devices": [
-        "beaglev-fire",
+        "beagle-am67",
         "recommended"
       ]
     }
