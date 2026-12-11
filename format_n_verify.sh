@@ -5,73 +5,92 @@ run_id () {
 	echo "" >> ./id.yml
 }
 
-run_img () {
+run_featured () {
 	if [ -f ./device/${device}/xfce-lts-73.yml ] ; then
 		cat ./device/${device}/xfce-lts-73.yml | sed 's/^/  /' >> ./id.yml
-		echo "" >> ./id.yml
-	fi
-	if [ -f ./device/${device}/xfce-lts-618.yml ] ; then
-		cat ./device/${device}/xfce-lts-618.yml | sed 's/^/  /' >> ./id.yml
-		echo "" >> ./id.yml
-	fi
-	if [ -f ./device/${device}/xfce-stable.yml ] ; then
-		cat ./device/${device}/xfce-stable.yml | sed 's/^/  /' >> ./id.yml
-		echo "" >> ./id.yml
-	fi
-	if [ -f ./device/${device}/xfce-ti-stable.yml ] ; then
-		cat ./device/${device}/xfce-ti-stable.yml | sed 's/^/  /' >> ./id.yml
 		echo "" >> ./id.yml
 	fi
 	if [ -f ./device/${device}/iot-lts-73.yml ] ; then
 		cat ./device/${device}/iot-lts-73.yml | sed 's/^/  /' >> ./id.yml
 		echo "" >> ./id.yml
 	fi
-	if [ -f ./device/${device}/iot-lts-618.yml ] ; then
-		cat ./device/${device}/iot-lts-618.yml | sed 's/^/  /' >> ./id.yml
-		echo "" >> ./id.yml
-	fi
-	if [ -f ./device/${device}/iot-stable.yml ] ; then
-		cat ./device/${device}/iot-stable.yml | sed 's/^/  /' >> ./id.yml
-		echo "" >> ./id.yml
-	fi
-	if [ -f ./device/${device}/iot-ti-stable.yml ] ; then
-		cat ./device/${device}/iot-ti-stable.yml | sed 's/^/  /' >> ./id.yml
-		echo "" >> ./id.yml
-	fi
 	if [ -f ./device/${device}/workshop-lts-73.yml ] ; then
 		cat ./device/${device}/workshop-lts-73.yml | sed 's/^/  /' >> ./id.yml
-		echo "" >> ./id.yml
-	fi
-	if [ -f ./device/${device}/workshop-lts-618.yml ] ; then
-		cat ./device/${device}/workshop-lts-618.yml | sed 's/^/  /' >> ./id.yml
-		echo "" >> ./id.yml
-	fi
-	if [ -f ./device/${device}/workshop-ti-stable.yml ] ; then
-		cat ./device/${device}/workshop-ti-stable.yml | sed 's/^/  /' >> ./id.yml
-		echo "" >> ./id.yml
-	fi
-	if [ -f ./device/${device}/base-compat.yml ] ; then
-		cat ./device/${device}/base-compat.yml | sed 's/^/  /' >> ./id.yml
 		echo "" >> ./id.yml
 	fi
 	if [ -f ./device/${device}/base-lts-73.yml ] ; then
 		cat ./device/${device}/base-lts-73.yml | sed 's/^/  /' >> ./id.yml
 		echo "" >> ./id.yml
 	fi
+}
+
+run_trixie_img () {
+	if [ -f ./device/${device}/xfce-lts-73.yml ] ; then
+		cat ./device/${device}/xfce-lts-73.yml | sed 's/^/    /' >> ./id.yml
+		echo "" >> ./id.yml
+	fi
+	if [ -f ./device/${device}/xfce-lts-618.yml ] ; then
+		cat ./device/${device}/xfce-lts-618.yml | sed 's/^/    /' >> ./id.yml
+		echo "" >> ./id.yml
+	fi
+	if [ -f ./device/${device}/xfce-stable.yml ] ; then
+		cat ./device/${device}/xfce-stable.yml | sed 's/^/    /' >> ./id.yml
+		echo "" >> ./id.yml
+	fi
+	if [ -f ./device/${device}/xfce-ti-stable.yml ] ; then
+		cat ./device/${device}/xfce-ti-stable.yml | sed 's/^/    /' >> ./id.yml
+		echo "" >> ./id.yml
+	fi
+	if [ -f ./device/${device}/iot-lts-73.yml ] ; then
+		cat ./device/${device}/iot-lts-73.yml | sed 's/^/    /' >> ./id.yml
+		echo "" >> ./id.yml
+	fi
+	if [ -f ./device/${device}/iot-lts-618.yml ] ; then
+		cat ./device/${device}/iot-lts-618.yml | sed 's/^/    /' >> ./id.yml
+		echo "" >> ./id.yml
+	fi
+	if [ -f ./device/${device}/iot-stable.yml ] ; then
+		cat ./device/${device}/iot-stable.yml | sed 's/^/    /' >> ./id.yml
+		echo "" >> ./id.yml
+	fi
+	if [ -f ./device/${device}/iot-ti-stable.yml ] ; then
+		cat ./device/${device}/iot-ti-stable.yml | sed 's/^/    /' >> ./id.yml
+		echo "" >> ./id.yml
+	fi
+	if [ -f ./device/${device}/workshop-lts-73.yml ] ; then
+		cat ./device/${device}/workshop-lts-73.yml | sed 's/^/    /' >> ./id.yml
+		echo "" >> ./id.yml
+	fi
+	if [ -f ./device/${device}/workshop-lts-618.yml ] ; then
+		cat ./device/${device}/workshop-lts-618.yml | sed 's/^/    /' >> ./id.yml
+		echo "" >> ./id.yml
+	fi
+	if [ -f ./device/${device}/workshop-ti-stable.yml ] ; then
+		cat ./device/${device}/workshop-ti-stable.yml | sed 's/^/    /' >> ./id.yml
+		echo "" >> ./id.yml
+	fi
+	if [ -f ./device/${device}/base-compat.yml ] ; then
+		cat ./device/${device}/base-compat.yml | sed 's/^/    /' >> ./id.yml
+		echo "" >> ./id.yml
+	fi
+	if [ -f ./device/${device}/base-lts-73.yml ] ; then
+		cat ./device/${device}/base-lts-73.yml | sed 's/^/    /' >> ./id.yml
+		echo "" >> ./id.yml
+	fi
 	if [ -f ./device/${device}/base-lts-618.yml ] ; then
-		cat ./device/${device}/base-lts-618.yml | sed 's/^/  /' >> ./id.yml
+		cat ./device/${device}/base-lts-618.yml | sed 's/^/    /' >> ./id.yml
 		echo "" >> ./id.yml
 	fi
 	if [ -f ./device/${device}/base-lts-612.yml ] ; then
-		cat ./device/${device}/base-lts-612.yml | sed 's/^/  /' >> ./id.yml
+		cat ./device/${device}/base-lts-612.yml | sed 's/^/    /' >> ./id.yml
 		echo "" >> ./id.yml
 	fi
 	if [ -f ./device/${device}/base-ti-stable.yml ] ; then
-		cat ./device/${device}/base-ti-stable.yml | sed 's/^/  /' >> ./id.yml
+		cat ./device/${device}/base-ti-stable.yml | sed 's/^/    /' >> ./id.yml
 		echo "" >> ./id.yml
 	fi
 	if [ -f ./device/${device}/base-stable.yml ] ; then
-		cat ./device/${device}/base-stable.yml | sed 's/^/  /' >> ./id.yml
+		cat ./device/${device}/base-stable.yml | sed 's/^/    /' >> ./id.yml
 		echo "" >> ./id.yml
 	fi
 }
@@ -91,6 +110,13 @@ run_bookworm_img () {
 	fi
 	if [ -f ./device/${device}/old-base-stable.yml ] ; then
 		cat ./device/${device}/old-base-stable.yml | sed 's/^/    /' >> ./id.yml
+		echo "" >> ./id.yml
+	fi
+}
+
+run_beaglev_fire_img () {
+	if [ -f ./device/${device}/base-lts-612.yml ] ; then
+		cat ./device/${device}/base-lts-612.yml | sed 's/^/  /' >> ./id.yml
 		echo "" >> ./id.yml
 	fi
 }
@@ -149,17 +175,24 @@ device="beagle-am335" ; run_id
 
 echo "os_list:" >> ./id.yml
 
-#echo "  - name: Debian 13 Images" >> ./id.yml
-#echo "    description: These are Debian 13 (Trixie) Images" >> ./id.yml
-#echo "    icon: https://media.githubusercontent.com/media/beagleboard/bb-imager-rs/refs/heads/main/assets/os/debian.png" >> ./id.yml
-#echo "    subitems:" >> ./id.yml
+device="beaglev-fire" ; run_beaglev_fire_img
 
-device="beagle-am67" ; run_img
-device="beagle-am62" ; run_img
-device="pocketbeagle2-am62" ; run_img
-device="beagle-tda4vm" ; run_img
-device="beagle-am335" ; run_img
-device="beaglev-fire" ; run_img
+device="beagle-am67" ; run_featured
+device="beagle-am62" ; run_featured
+device="pocketbeagle2-am62" ; run_featured
+device="beagle-tda4vm" ; run_featured
+device="beagle-am335" ; run_featured
+
+echo "  - name: Debian 13 Images" >> ./id.yml
+echo "    description: These are Debian 13 (Trixie) Images" >> ./id.yml
+echo "    icon: https://media.githubusercontent.com/media/beagleboard/bb-imager-rs/refs/heads/main/assets/os/debian.png" >> ./id.yml
+echo "    subitems:" >> ./id.yml
+
+device="beagle-am67" ; run_trixie_img
+device="beagle-am62" ; run_trixie_img
+device="pocketbeagle2-am62" ; run_trixie_img
+device="beagle-tda4vm" ; run_trixie_img
+device="beagle-am335" ; run_trixie_img
 
 echo "  - name: Debian 12 Images" >> ./id.yml
 echo "    description: These are Debian 12 (Bookworm) Images" >> ./id.yml
