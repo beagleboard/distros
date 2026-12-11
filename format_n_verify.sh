@@ -25,10 +25,6 @@ run_featured () {
 }
 
 run_trixie_img () {
-	if [ -f ./device/${device}/xfce-lts-73.yml ] ; then
-		cat ./device/${device}/xfce-lts-73.yml | sed 's/^/    /' >> ./id.yml
-		echo "" >> ./id.yml
-	fi
 	if [ -f ./device/${device}/xfce-lts-618.yml ] ; then
 		cat ./device/${device}/xfce-lts-618.yml | sed 's/^/    /' >> ./id.yml
 		echo "" >> ./id.yml
@@ -39,10 +35,6 @@ run_trixie_img () {
 	fi
 	if [ -f ./device/${device}/xfce-ti-stable.yml ] ; then
 		cat ./device/${device}/xfce-ti-stable.yml | sed 's/^/    /' >> ./id.yml
-		echo "" >> ./id.yml
-	fi
-	if [ -f ./device/${device}/iot-lts-73.yml ] ; then
-		cat ./device/${device}/iot-lts-73.yml | sed 's/^/    /' >> ./id.yml
 		echo "" >> ./id.yml
 	fi
 	if [ -f ./device/${device}/iot-lts-618.yml ] ; then
@@ -57,10 +49,6 @@ run_trixie_img () {
 		cat ./device/${device}/iot-ti-stable.yml | sed 's/^/    /' >> ./id.yml
 		echo "" >> ./id.yml
 	fi
-	if [ -f ./device/${device}/workshop-lts-73.yml ] ; then
-		cat ./device/${device}/workshop-lts-73.yml | sed 's/^/    /' >> ./id.yml
-		echo "" >> ./id.yml
-	fi
 	if [ -f ./device/${device}/workshop-lts-618.yml ] ; then
 		cat ./device/${device}/workshop-lts-618.yml | sed 's/^/    /' >> ./id.yml
 		echo "" >> ./id.yml
@@ -71,10 +59,6 @@ run_trixie_img () {
 	fi
 	if [ -f ./device/${device}/base-compat.yml ] ; then
 		cat ./device/${device}/base-compat.yml | sed 's/^/    /' >> ./id.yml
-		echo "" >> ./id.yml
-	fi
-	if [ -f ./device/${device}/base-lts-73.yml ] ; then
-		cat ./device/${device}/base-lts-73.yml | sed 's/^/    /' >> ./id.yml
 		echo "" >> ./id.yml
 	fi
 	if [ -f ./device/${device}/base-lts-618.yml ] ; then
