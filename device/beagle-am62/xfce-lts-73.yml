@@ -1,14 +1,16 @@
-- name: BeaglePlay Debian 13 v7.3.x-k3 XFCE (Vulkan/Mesa 26.0.x) 2026-11-24
+- name: BeaglePlay Debian 13 v7.3.x-k3 XFCE (Vulkan/Mesa 26.0.x) 2026-12-15
   description: Debian 13 (Trixie) with the Xfce Desktop for BeaglePlay based on TI AM62 processor running linux 7.3.
   icon: https://media.githubusercontent.com/media/beagleboard/bb-imager-rs/refs/heads/main/assets/os/debian.png
-  url: https://files.beagle.cc/file/beagleboard-public-2021/images/beagleplay-debian-13.8-xfce-v7.3-k3-arm64-2026-11-24-12gb.img.xz
-  bmap: https://raw.githubusercontent.com/beagleboard/distros/refs/heads/main/bmap-temp/beagleplay-debian-13.8-xfce-v7.3-k3-arm64-2026-11-24-12gb.bmap
-  sbom: https://raw.githubusercontent.com/beagleboard/sbom-archive/refs/heads/main/sbom/beagleplay-debian-13.8-xfce-v7.3-k3-arm64-2026-11-24-12gb.syft.spdx.json.xz
+  url: https://files.beagle.cc/file/beagleboard-public-2021/images/beagleplay-debian-13.8-xfce-v7.3-k3-arm64-2026-12-15-12gb.img.xz
+  bmap: https://raw.githubusercontent.com/beagleboard/distros/refs/heads/main/bmap-temp/beagleplay-debian-13.8-xfce-v7.3-k3-arm64-2026-12-15-12gb.bmap
+  sbom: https://raw.githubusercontent.com/beagleboard/sbom-archive/refs/heads/main/sbom/beagleplay-debian-13.8-xfce-v7.3-k3-arm64-2026-12-15-12gb.syft.spdx.json.xz
+  spdx-json: https://raw.githubusercontent.com/beagleboard/beagle-spdx-json-2026/refs/heads/main/2026-12-15/beagleplay-debian-13.8-xfce-v7.3-k3-arm64-2026-12-15-12gb.syft.spdx.json.xz
+  cyclonedx-json: https://raw.githubusercontent.com/beagleboard/beagle-cdx-json-2026/refs/heads/main/2026-12-15/beagleplay-debian-13.8-xfce-v7.3-k3-arm64-2026-12-15-12gb.syft.cdx.json.xz
   extract_size: 12884901888
-  extract_sha256: 787671f0c6058aa45cad48e457d4e1d6850dfb59e0771da7dd247169df23983e
-  image_download_size: 1331482036
-  image_download_sha256: 9c68fd089777a8abf7af71a1ab4cb75557f3d08abd2d4fe19da636ac3c5d944a
-  release_date: '2026-11-24'
+  extract_sha256: a4caca3d06e538e66d08266279cce0650d09e70528d0c4fac14e2451be52e41f
+  image_download_size: 1411213552
+  image_download_sha256: d42149fd89d778f43b07200532d69aac68639e63bef075b541514c13a53844c8
+  release_date: '2026-12-15'
   init_format: sysconf
   devices:
     - beagle-am62

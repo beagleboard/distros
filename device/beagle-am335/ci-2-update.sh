@@ -20,6 +20,10 @@ grab_trixie () {
 	mv -v /tmp/${file_prefix}.bmap ../../bmap-temp/
 
 	wget -c --directory-prefix=/tmp/ ${server_base_dir}/${server_dir}/${date}/${file_prefix}.img.xz.yml.txt
+	if [ ! -f /tmp/${file_prefix}.img.xz.yml.txt ] ; then
+		echo "Failure to get ${server_base_dir}/${server_dir}/${date}/${file_prefix}.img.xz.yml.txt"
+		exit 2
+	fi
 	mv -v /tmp/${file_prefix}.img.xz.yml.txt ${ymlfile}.yml
 
 	wget -c --directory-prefix=/tmp/ ${server_base_dir}/${server_dir}/${date}/${file_prefix}.syft.spdx.json.xz
@@ -52,6 +56,10 @@ grab_bookworm () {
 	mv -v /tmp/${file_prefix}.bmap ../../bmap-temp/
 
 	wget -c --directory-prefix=/tmp/ ${server_base_dir}/${server_dir}/${date}/${file_prefix}.img.xz.yml.txt
+	if [ ! -f /tmp/${file_prefix}.img.xz.yml.txt ] ; then
+		echo "Failure to get ${server_base_dir}/${server_dir}/${date}/${file_prefix}.img.xz.yml.txt"
+		exit 2
+	fi
 	mv -v /tmp/${file_prefix}.img.xz.yml.txt old-${ymlfile}.yml
 
 	wget -c --directory-prefix=/tmp/ ${server_base_dir}/${server_dir}/${date}/${file_prefix}.syft.spdx.json.xz

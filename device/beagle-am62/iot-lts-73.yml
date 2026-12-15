@@ -1,14 +1,16 @@
-- name: BeaglePlay Debian 13 v7.3.x-k3 IoT 2026-11-24
+- name: BeaglePlay Debian 13 v7.3.x-k3 IoT 2026-12-15
   description: Debian 13 (Trixie) with no desktop environment for BeaglePlay based on TI AM62 processor running linux 7.3.
   icon: https://media.githubusercontent.com/media/beagleboard/bb-imager-rs/refs/heads/main/assets/os/debian.png
-  url: https://files.beagle.cc/file/beagleboard-public-2021/images/beagleplay-debian-13.8-iot-v7.3-k3-arm64-2026-11-24-10gb.img.xz
-  bmap: https://raw.githubusercontent.com/beagleboard/distros/refs/heads/main/bmap-temp/beagleplay-debian-13.8-iot-v7.3-k3-arm64-2026-11-24-10gb.bmap
-  sbom: https://raw.githubusercontent.com/beagleboard/sbom-archive/refs/heads/main/sbom/beagleplay-debian-13.8-iot-v7.3-k3-arm64-2026-11-24-10gb.syft.spdx.json.xz
+  url: https://files.beagle.cc/file/beagleboard-public-2021/images/beagleplay-debian-13.8-iot-v7.3-k3-arm64-2026-12-15-10gb.img.xz
+  bmap: https://raw.githubusercontent.com/beagleboard/distros/refs/heads/main/bmap-temp/beagleplay-debian-13.8-iot-v7.3-k3-arm64-2026-12-15-10gb.bmap
+  sbom: https://raw.githubusercontent.com/beagleboard/sbom-archive/refs/heads/main/sbom/beagleplay-debian-13.8-iot-v7.3-k3-arm64-2026-12-15-10gb.syft.spdx.json.xz
+  spdx-json: https://raw.githubusercontent.com/beagleboard/beagle-spdx-json-2026/refs/heads/main/2026-12-15/beagleplay-debian-13.8-iot-v7.3-k3-arm64-2026-12-15-10gb.syft.spdx.json.xz
+  cyclonedx-json: https://raw.githubusercontent.com/beagleboard/beagle-cdx-json-2026/refs/heads/main/2026-12-15/beagleplay-debian-13.8-iot-v7.3-k3-arm64-2026-12-15-10gb.syft.cdx.json.xz
   extract_size: 10737418240
-  extract_sha256: b9178c43efd01c9276fbd1a40aafbcacb4419bb0ea216fd17ec71f03e7e58206
-  image_download_size: 1223785680
-  image_download_sha256: 87083857dea9fe3674ee5e048b053fbbf42513deecf8cde92578c6610d8f97b7
-  release_date: '2026-11-24'
+  extract_sha256: c05af00d3c2670d47defe70807a2ff4731d555dd7fe1c1f3256ff97aa883c6da
+  image_download_size: 1260838164
+  image_download_sha256: c59aea8c39ff3b2b8b31ad68db16d3306b5e5e8ae77bb1959953de2697b084e3
+  release_date: '2026-12-15'
   init_format: sysconf
   devices:
     - beagle-am62

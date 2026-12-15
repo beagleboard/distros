@@ -1,14 +1,16 @@
-- name: BeaglePlay Debian 13 v6.18.x-k3 XFCE (Vulkan/Mesa 26.0.x) 2026-11-24
+- name: BeaglePlay Debian 13 v6.18.x-k3 XFCE (Vulkan/Mesa 26.0.x) 2026-12-15
   description: Debian 13 (Trixie) with the Xfce Desktop for BeaglePlay based on TI AM62 processor running linux 6.18, mainline support till Dec, 2028.
   icon: https://media.githubusercontent.com/media/beagleboard/bb-imager-rs/refs/heads/main/assets/os/debian.png
-  url: https://files.beagle.cc/file/beagleboard-public-2021/images/beagleplay-debian-13.8-xfce-v6.18-k3-arm64-2026-11-24-12gb.img.xz
-  bmap: https://raw.githubusercontent.com/beagleboard/distros/refs/heads/main/bmap-temp/beagleplay-debian-13.8-xfce-v6.18-k3-arm64-2026-11-24-12gb.bmap
-  sbom: https://raw.githubusercontent.com/beagleboard/sbom-archive/refs/heads/main/sbom/beagleplay-debian-13.8-xfce-v6.18-k3-arm64-2026-11-24-12gb.syft.spdx.json.xz
+  url: https://files.beagle.cc/file/beagleboard-public-2021/images/beagleplay-debian-13.8-xfce-v6.18-k3-arm64-2026-12-15-12gb.img.xz
+  bmap: https://raw.githubusercontent.com/beagleboard/distros/refs/heads/main/bmap-temp/beagleplay-debian-13.8-xfce-v6.18-k3-arm64-2026-12-15-12gb.bmap
+  sbom: https://raw.githubusercontent.com/beagleboard/sbom-archive/refs/heads/main/sbom/beagleplay-debian-13.8-xfce-v6.18-k3-arm64-2026-12-15-12gb.syft.spdx.json.xz
+  spdx-json: https://raw.githubusercontent.com/beagleboard/beagle-spdx-json-2026/refs/heads/main/2026-12-15/beagleplay-debian-13.8-xfce-v6.18-k3-arm64-2026-12-15-12gb.syft.spdx.json.xz
+  cyclonedx-json: https://raw.githubusercontent.com/beagleboard/beagle-cdx-json-2026/refs/heads/main/2026-12-15/beagleplay-debian-13.8-xfce-v6.18-k3-arm64-2026-12-15-12gb.syft.cdx.json.xz
   extract_size: 12884901888
-  extract_sha256: 3fa5fa2ec8128f48df538a70b8eb1a8ce2c0c3642e1c0a5578572860567ae117
-  image_download_size: 1326805820
-  image_download_sha256: 78729bdba8614c4c9cf2a2ca50bf59b40738820ac3f439c4effb49805ae66030
-  release_date: '2026-11-24'
+  extract_sha256: 9957b767a837a90fc00a92300e1be2e57c606f26536a480f53b3112239a012de
+  image_download_size: 1388427492
+  image_download_sha256: 6baa92b2b236c29f25a64c5f81bc40530a45f75a3faba04bf2d97392b45216c7
+  release_date: '2026-12-15'
   init_format: sysconf
   devices:
     - beagle-am62
