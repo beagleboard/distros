@@ -1,14 +1,16 @@
-- name: PocketBeagle 2 Debian 13 v7.3.x-k3 IoT (TechLab Workshop) 2026-11-24
+- name: PocketBeagle 2 Debian 13 v7.3.x-k3 IoT (TechLab Workshop) 2026-12-15
   description: Debian 13 (Trixie) with no desktop environment for PocketBeagle 2 (and PocketBeagle 2 Industrial) based on TI AM62 processor running linux 7.3.
   icon: https://media.githubusercontent.com/media/beagleboard/bb-imager-rs/refs/heads/main/assets/os/debian.png
-  url: https://files.beagle.cc/file/beagleboard-public-2021/images/pocketbeagle2-workshop-debian-13.8-iot-v7.3-k3-arm64-2026-11-24-10gb.img.xz
-  bmap: https://raw.githubusercontent.com/beagleboard/distros/refs/heads/main/bmap-temp/pocketbeagle2-workshop-debian-13.8-iot-v7.3-k3-arm64-2026-11-24-10gb.bmap
-  sbom: https://raw.githubusercontent.com/beagleboard/sbom-archive/refs/heads/main/sbom/pocketbeagle2-workshop-debian-13.8-iot-v7.3-k3-arm64-2026-11-24-10gb.syft.spdx.json.xz
+  url: https://files.beagle.cc/file/beagleboard-public-2021/images/pocketbeagle2-workshop-debian-13.8-iot-v7.3-k3-arm64-2026-12-15-10gb.img.xz
+  bmap: https://raw.githubusercontent.com/beagleboard/distros/refs/heads/main/bmap-temp/pocketbeagle2-workshop-debian-13.8-iot-v7.3-k3-arm64-2026-12-15-10gb.bmap
+  sbom: https://raw.githubusercontent.com/beagleboard/sbom-archive/refs/heads/main/sbom/pocketbeagle2-workshop-debian-13.8-iot-v7.3-k3-arm64-2026-12-15-10gb.syft.spdx.json.xz
+  spdx-json: https://raw.githubusercontent.com/beagleboard/beagle-spdx-json-2026/refs/heads/main/2026-12-15/pocketbeagle2-workshop-debian-13.8-iot-v7.3-k3-arm64-2026-12-15-10gb.syft.spdx.json.xz
+  cyclonedx-json: https://raw.githubusercontent.com/beagleboard/beagle-cdx-json-2026/refs/heads/main/2026-12-15/pocketbeagle2-workshop-debian-13.8-iot-v7.3-k3-arm64-2026-12-15-10gb.syft.cdx.json.xz
   extract_size: 10737418240
-  extract_sha256: a4546536df919ef06a89bb0df1c3417196a43d64f34cf9c03e209f72d5e71150
-  image_download_size: 1223975128
-  image_download_sha256: e694091f6cbb186a6681ea07f96cc25db0e46be4733b40073cc696a5fd75a888
-  release_date: '2026-11-24'
+  extract_sha256: f83bcaf1c69a2ee0341421687db26a2339cee409c384a29db9610f22c5940687
+  image_download_size: 1263457336
+  image_download_sha256: 07ad4239e8e01d0d9ba2596ef78c09b974cc423a6dd7a769a77537cc71ce6df6
+  release_date: '2026-12-15'
   init_format: sysconf
   devices:
     - pocketbeagle2-am62
