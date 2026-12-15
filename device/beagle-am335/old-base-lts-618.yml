@@ -1,14 +1,16 @@
-- name: BeagleBone Black Debian 12 v6.18.x 2026-11-24
+- name: BeagleBone Black Debian 12 v6.18.x 2026-12-15
   description: Debian 12 (Bookworm) with no desktop environment for BeagleBone Black based on TI AM335x processor running linux 6.18, mainline support till Dec, 2028.
   icon: https://media.githubusercontent.com/media/beagleboard/bb-imager-rs/refs/heads/main/assets/os/debian.png
-  url: https://files.beagle.cc/file/beagleboard-public-2021/images/am335x-debian-12.15-base-v6.18-armhf-2026-11-24-4gb.img.xz
-  bmap: https://raw.githubusercontent.com/beagleboard/distros/refs/heads/main/bmap-temp/am335x-debian-12.15-base-v6.18-armhf-2026-11-24-4gb.bmap
-  sbom: https://raw.githubusercontent.com/beagleboard/sbom-archive/refs/heads/main/sbom/am335x-debian-12.15-base-v6.18-armhf-2026-11-24-4gb.syft.spdx.json.xz
+  url: https://files.beagle.cc/file/beagleboard-public-2021/images/am335x-debian-12.15-base-v6.18-armhf-2026-12-15-4gb.img.xz
+  bmap: https://raw.githubusercontent.com/beagleboard/distros/refs/heads/main/bmap-temp/am335x-debian-12.15-base-v6.18-armhf-2026-12-15-4gb.bmap
+  sbom: https://raw.githubusercontent.com/beagleboard/sbom-archive/refs/heads/main/sbom/am335x-debian-12.15-base-v6.18-armhf-2026-12-15-4gb.syft.spdx.json.xz
+  spdx-json: https://raw.githubusercontent.com/beagleboard/beagle-spdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-12.15-base-v6.18-armhf-2026-12-15-4gb.syft.spdx.json.xz
+  cyclonedx-json: https://raw.githubusercontent.com/beagleboard/beagle-cdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-12.15-base-v6.18-armhf-2026-12-15-4gb.syft.cdx.json.xz
   extract_size: 3774873600
-  extract_sha256: c1ffcdd048a627c11eb7693236f2149e105994383b12202a33a1601133d52b4b
-  image_download_size: 383621580
-  image_download_sha256: 02373262df041db821fd86f3379c4bf2b0f6d2a11f61bfd496754750ffe9e7ca
-  release_date: '2026-11-24'
+  extract_sha256: 1a1b0171aa289da14b03705f36b219668850a288e87aa135da6c2e73033df3c5
+  image_download_size: 384797796
+  image_download_sha256: 664f3f9aa4094a704f53127e2a587ff5970ef825fb10b96e2732e2f0a063bf84
+  release_date: '2026-12-15'
   init_format: sysconf
   devices:
     - beagle-am335
