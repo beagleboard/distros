@@ -49,10 +49,6 @@ run_trixie_img () {
 		cat ./device/${device}/iot-ti-stable.yml | sed 's/^/    /' >> ./id.yml
 		echo "" >> ./id.yml
 	fi
-	if [ -f ./device/${device}/workshop-lts-618.yml ] ; then
-		cat ./device/${device}/workshop-lts-618.yml | sed 's/^/    /' >> ./id.yml
-		echo "" >> ./id.yml
-	fi
 	if [ -f ./device/${device}/workshop-ti-stable.yml ] ; then
 		cat ./device/${device}/workshop-ti-stable.yml | sed 's/^/    /' >> ./id.yml
 		echo "" >> ./id.yml
