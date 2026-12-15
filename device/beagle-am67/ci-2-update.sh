@@ -20,14 +20,23 @@ grab_image () {
 		exit 2
 	fi
 	mv -v /tmp/${file_prefix}.img.xz.yml.txt ${ymlfile}.yml
-	sed -i -e 's:distros/refs/heads/main/sbom-temp:sbom-archive/refs/heads/main/sbom:g' ${ymlfile}.yml
 
 	wget -c --directory-prefix=/tmp/ ${server_base_dir}/${server_dir}/${date}/${file_prefix}.syft.spdx.json.xz
 	if [ ! -f /tmp/${file_prefix}.syft.spdx.json.xz ] ; then
 		echo "Failure to get ${server_base_dir}/${server_dir}/${date}/${file_prefix}.syft.spdx.json.xz"
 		exit 2
 	fi
-	mv -v /tmp/${file_prefix}.syft.spdx.json.xz ../../../sbom-archive/sbom/
+	cp -v /tmp/${file_prefix}.syft.spdx.json.xz ../../../sbom-archive/sbom/
+	mkdir -p ../../../beagle-spdx-json-2026/${date}/ || true
+	mv -v /tmp/${file_prefix}.syft.spdx.json.xz ../../../beagle-spdx-json-2026/${date}/
+
+	wget -c --directory-prefix=/tmp/ ${server_base_dir}/${server_dir}/${date}/${file_prefix}.syft.cdx.json.xz
+	if [ ! -f /tmp/${file_prefix}.syft.cdx.json.xz ] ; then
+		echo "Failure to get ${server_base_dir}/${server_dir}/${date}/${file_prefix}.syft.cdx.json.xz"
+		exit 2
+	fi
+	mkdir -p ../../../beagle-cdx-json-2026/${date}/ || true
+	mv -v /tmp/${file_prefix}.syft.cdx.json.xz ../../../beagle-cdx-json-2026/${date}/
 }
 
 size="10gb"

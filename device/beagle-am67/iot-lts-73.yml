@@ -1,14 +1,16 @@
-- name: BeagleY-AI Debian 13 v7.3.x-k3 IoT 2026-11-24
+- name: BeagleY-AI Debian 13 v7.3.x-k3 IoT 2026-12-15
   description: Debian 13 (Trixie) with no desktop environment for BeagleY-AI based on TI AM67A (J722S) processor running linux 7.3.
   icon: https://media.githubusercontent.com/media/beagleboard/bb-imager-rs/refs/heads/main/assets/os/debian.png
-  url: https://files.beagle.cc/file/beagleboard-public-2021/images/beagley-ai-debian-13.8-iot-v7.3-k3-arm64-2026-11-24-10gb.img.xz
-  bmap: https://raw.githubusercontent.com/beagleboard/distros/refs/heads/main/bmap-temp/beagley-ai-debian-13.8-iot-v7.3-k3-arm64-2026-11-24-10gb.bmap
-  sbom: https://raw.githubusercontent.com/beagleboard/sbom-archive/refs/heads/main/sbom/beagley-ai-debian-13.8-iot-v7.3-k3-arm64-2026-11-24-10gb.syft.spdx.json.xz
+  url: https://files.beagle.cc/file/beagleboard-public-2021/images/beagley-ai-debian-13.8-iot-v7.3-k3-arm64-2026-12-15-10gb.img.xz
+  bmap: https://raw.githubusercontent.com/beagleboard/distros/refs/heads/main/bmap-temp/beagley-ai-debian-13.8-iot-v7.3-k3-arm64-2026-12-15-10gb.bmap
+  sbom: https://raw.githubusercontent.com/beagleboard/sbom-archive/refs/heads/main/sbom/beagley-ai-debian-13.8-iot-v7.3-k3-arm64-2026-12-15-10gb.syft.spdx.json.xz
+  spdx-json: https://raw.githubusercontent.com/beagleboard/beagle-spdx-json-2026/refs/heads/main/2026-12-15/beagley-ai-debian-13.8-iot-v7.3-k3-arm64-2026-12-15-10gb.syft.spdx.json.xz
+  cyclonedx-json: https://raw.githubusercontent.com/beagleboard/beagle-cdx-json-2026/refs/heads/main/2026-12-15/beagley-ai-debian-13.8-iot-v7.3-k3-arm64-2026-12-15-10gb.syft.cdx.json.xz
   extract_size: 10737418240
-  extract_sha256: 7690f679575dd270fc994da2490512b57b79f8850fc43147dfa5c5f3bb3f172d
-  image_download_size: 1224429788
-  image_download_sha256: b4b4e2b58c915de0a1af1b10fa799921bdf891e5275a375d812ab95bd471a108
-  release_date: '2026-11-24'
+  extract_sha256: 3c9516ae08cb46b56de6390083811d78d671db1e8e4d386e0de449faffaa9156
+  image_download_size: 1256196112
+  image_download_sha256: 5023f7de01f56077113f8d6cc83fa0987da30cddb57e4f9c73da577dd543ee54
+  release_date: '2026-12-15'
   init_format: sysconf
   devices:
     - beagle-am67
