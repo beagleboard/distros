@@ -1,0 +1,152 @@
+<?xml version="1.0" ?>
+<!-- This file contains the block map for an image file, which is basically
+     a list of useful (mapped) block numbers in the image file. In other words,
+     it lists only those blocks which contain data (boot sector, partition
+     table, file-system metadata, files, directories, extents, etc). These
+     blocks have to be copied to the target device. The other blocks do not
+     contain any useful data and do not have to be copied to the target
+     device.
+
+     The block map is an optimization which allows to copy or flash the image
+     to the image quicker than copying of flashing the entire image. This is
+     because with bmap less data is copied: <MappedBlocksCount> blocks instead
+     of <BlocksCount> blocks.
+
+     Besides the machine-readable data, this file contains useful commentaries
+     which contain human-readable information like image size, percentage of
+     mapped data, etc.
+
+     The 'version' attribute is the block map file format version in the
+     'major.minor' format. The version major number is increased whenever an
+     incompatible block map format change is made. The minor number changes
+     in case of minor backward-compatible changes. -->
+
+<bmap version="2.0">
+    <!-- Image size in bytes: 12.0 GiB -->
+    <ImageSize> 12884901888 </ImageSize>
+
+    <!-- Size of a block in bytes -->
+    <BlockSize> 4096 </BlockSize>
+
+    <!-- Count of blocks in the image file -->
+    <BlocksCount> 3145728 </BlocksCount>
+
+    <!-- Count of mapped blocks: 4.9 GiB or 40.8%     -->
+    <MappedBlocksCount> 1284982 </MappedBlocksCount>
+
+    <!-- Type of checksum used in this file -->
+    <ChecksumType> sha256 </ChecksumType>
+
+    <!-- The checksum of this bmap file. When it is calculated, the value of
+         the checksum has to be zero (all ASCII "0" symbols).  -->
+    <BmapFileChecksum> 211f6473d26e1c02c734d183f3daa55ad7d7d68a680d71afe017e4aa6649cdf8 </BmapFileChecksum>
+
+    <!-- The block map which consists of elements which may either be a
+         range of blocks or a single block. The 'chksum' attribute
+         (if present) is the checksum of this block range. -->
+    <BlockMap>
+        <Range chksum="229b22fc89ddac07a6f5918168b8a2d0a504bdecf425f2fce4b0616fe49b8b09"> 0 </Range>
+        <Range chksum="1fbe0b89d0347bf59455654fc4f6291def800b5bb162aead3d44387d021636a5"> 256-12754 </Range>
+        <Range chksum="434deab6826e7a2e0c0cf492892226de0de5c30956c35ae6b33f8a4a59928baa"> 65792 </Range>
+        <Range chksum="a07dece88f3b65a7755da71cdef1e64605c964d0f8af99a8974096f45e585d74"> 1114368-1115366 </Range>
+        <Range chksum="09111d17560b6240179ca5ea2fde4c93ec9179a4f4b64365bcb96fe82f5859c4"> 1115368 </Range>
+        <Range chksum="09111d17560b6240179ca5ea2fde4c93ec9179a4f4b64365bcb96fe82f5859c4"> 1115370 </Range>
+        <Range chksum="d71b7ae6eac44b474c48e5bb2d8b724b98e311609fb026853df102b96c9c37f6"> 1115377 </Range>
+        <Range chksum="a8cd7d296808a304dd59f8e6270ad8d4737305265dc38e35c90783b38a1c4837"> 1115393-1115534 </Range>
+        <Range chksum="e38169312f2094645f77c639c07c0e445fe91b51b2a5bd62543e06dbb6b8eae3"> 1123585-1123869 </Range>
+        <Range chksum="c6b7e35d5a75fd0830c610a8b815a389e00ed9982dc9e11654b47cf9a34836d5"> 1147136-1147137 </Range>
+        <Range chksum="6ec4c87ef65c6e7306f5ed0cd812e9ecc46a2868715524550803b581cf50701a"> 1148129-1148145 </Range>
+        <Range chksum="85a8b9092c6a5f5b9ea1dbcbb10dfb5ffd279b459126a2ea131784fe6e8913c7"> 1148160-1151926 </Range>
+        <Range chksum="5be15a886b8e7ad0edf5ad8a80c158d02182d875862bf7535037a2f4622b005f"> 1151936-1152240 </Range>
+        <Range chksum="1799b4fd01d8557558073ed768ce0e3088b021ccaf7043aaec9edfd700c63f59"> 1152256-1152568 </Range>
+        <Range chksum="b6b68495826b935e89f5746db53f861213f9cc0cd17297fbf784aac3bc9d3000"> 1152768-1152926 </Range>
+        <Range chksum="81126f0f596485d4871c0a7dd8514a3778136559215d4474171081052a8c51f1"> 1152928-1166705 </Range>
+        <Range chksum="f17b66526569a7e161292f9604127887162a8ba8a543cabe54998cf2d1d31fb5"> 1166720-1167539 </Range>
+        <Range chksum="c7c056bb7a75f9efa1a7ccbdff4fbd2d66e2b30bf91095fb142aaf2222b51e8a"> 1167552-1172347 </Range>
+        <Range chksum="7b0b753b8cb4b939a706e8aaee982487b04494f7519f7d8186e6e16a5c20bb48"> 1172352-1179125 </Range>
+        <Range chksum="ba08546afb41f302dccf0bde3f0ec534fb5b26f2849e53f3aca2ac1d90226e88"> 1179136-1179538 </Range>
+        <Range chksum="51ff42003af87f2100b8538c72c0c1aaa04102212572f093630fdf9cd85d8ce6"> 1179552-1179583 </Range>
+        <Range chksum="0a1148b5a7f3d97f9c64a3b07287abb2646f4e662cf4a32f7008d021a3b8ea8d"> 1179648-1183216 </Range>
+        <Range chksum="10a1e39f62d53b94c1126029e72945a6bfa727d1c36f4aaeb4981db09e0095ca"> 1183232-1183728 </Range>
+        <Range chksum="810a5bd85eb48b558061065531d9532534ca9ca909979e9a2bb8fd11693f1d95"> 1183744-1183858 </Range>
+        <Range chksum="5b2536a3982dd94878d6c4efbcbd26ec61b4bdc151a0106b9799bff64a1e4722"> 1183872-1188080 </Range>
+        <Range chksum="bc9f16998701222016e3e2a838ae71e509c5763ee44dcccfe9e5392ac05fe447"> 1188096-1212673 </Range>
+        <Range chksum="645d6daec5c15623c46284329bfa87e8c4f349e530816208fcbc75c16002297f"> 1213665-1214714 </Range>
+        <Range chksum="f6f23a14f6b9d5992bbf8fa08ef04fb2bb50e0ebe997998a26e94b6e2739e732"> 1214720-1220848 </Range>
+        <Range chksum="c90cd29e1bb0d049e894bcc217503203fab6d82c7821dde1e5792a40afb68f5c"> 1220864-1229038 </Range>
+        <Range chksum="9713dcb9ae0069f4cd08dd761b1c7e3cc5585e0266ff0bd97ddd0250a6db28ce"> 1229056-1237241 </Range>
+        <Range chksum="5e694df01afa2e8e48d8998ba0665ecf1e3ec4f67fdf2ea044e3ca40bdc5f0a0"> 1237248-1257727 </Range>
+        <Range chksum="414f1cc46ca8f5c7e87e7e173cb7995b022e5f326f73f3395a07382aab1e01af"> 1278208-1278209 </Range>
+        <Range chksum="bfa16d3a3caaf94112e4746509a2cd6ceebc9067218be2515442ecb53c9fd354"> 1343744-1343745 </Range>
+        <Range chksum="2a9cf3d177a64349b3327361c40b2d19f7ab245c36acb36c50bdee8808075b35"> 1409280-1409281 </Range>
+        <Range chksum="7f0d5e04e886d50b38811ee8ba8a18d0df7b806495f13d7a78797b1a208c885e"> 1638656-1638663 </Range>
+        <Range chksum="09111d17560b6240179ca5ea2fde4c93ec9179a4f4b64365bcb96fe82f5859c4"> 1638665 </Range>
+        <Range chksum="09111d17560b6240179ca5ea2fde4c93ec9179a4f4b64365bcb96fe82f5859c4"> 1638667 </Range>
+        <Range chksum="e2ad42bc4a2b365d9275fa133b14ee675dd1dc9288f0d93498b680cd9bac8c32"> 1638672-1638679 </Range>
+        <Range chksum="ddf0868108ebe056cbec040a60834b1dc7770cef017265fb5d61e4874d958a79"> 1638688-1642584 </Range>
+        <Range chksum="f23adeabe8df04667b7740c3434dce25c8e2b6364594973d192532cd1d9a0991"> 1646880-1647229 </Range>
+        <Range chksum="0806192654b4cb711750cf1ce33548dbb13dab4388f0fbb1f9e4859d2975d745"> 1671424-1778927 </Range>
+        <Range chksum="acc13dde6fa5e68d5d6cdc09ecbb60ace82bc51b4f09bd08ad923f66be431b60"> 1778944-1808119 </Range>
+        <Range chksum="b878872a7131277a495f78b5197469019636fe41ebf45f7332333acede76dd85"> 1808128-1809659 </Range>
+        <Range chksum="1f936a0c938c75ced873a5c7503b520d597020bf85a8cc852b081b01fc4c9b57"> 1809664-1812211 </Range>
+        <Range chksum="18c61b88673ad03bdc9c7ff0b991e43aedcc726778f48d9b7484d76e03cc7682"> 1812224-1814767 </Range>
+        <Range chksum="85a90a1d8c43caa120d920b6f2b73e73f9f1f12116216b6a0a251f13a90dc72c"> 1814784-1819375 </Range>
+        <Range chksum="90dc87589fa7082899f2d3ce32e350aa06f4d208060a2560cecc4c690b3a2ab6"> 1819392-1820403 </Range>
+        <Range chksum="b23ed172851dcc8bc9677622ae25c565994dbb64ab682da7eb55f0d4c540ab6d"> 1820416-1821427 </Range>
+        <Range chksum="19582b6c3a896322d7647eda6d9edb52d9c158b9d018051fd28ea82a6184bc9d"> 1821440-1824499 </Range>
+        <Range chksum="a26d58e0c4489d7aa390c1e634eb25b0bb531f7d8857153d54b4f268cacabc38"> 1824512-1825531 </Range>
+        <Range chksum="3aeb01bd7b7b5c864e23ecb639b7ff8388b4a82a9f1eb910185f82cc6d14e9af"> 1825536-1827059 </Range>
+        <Range chksum="4d89f9070813d87a392b7baed7f746c085c468ea9a8ab78830219d6f67612a3f"> 1827072-1830133 </Range>
+        <Range chksum="e8f2694c8eb43974e66bbad7606a6337e597b02a1c4ae4a61001dcac01e6a927"> 1830144-1831152 </Range>
+        <Range chksum="ddb7711526e3c5e780735254d456e9d2306e3467388342e5e7ca5f05540395f3"> 1831168-1832175 </Range>
+        <Range chksum="0a25ab6df47caaa87d74548b348f9215e7f7c4244574165d447e3ded6f733c9c"> 1832192-1833975 </Range>
+        <Range chksum="d5f438e5cc1785bd906846795e36172c9cf5718f89b97a01683eb31f70d73666"> 1833984-1843447 </Range>
+        <Range chksum="169a866fe066e325960d3a93ab789b3cc38888c65e3764d73ebd483040a0657f"> 1843456-1863895 </Range>
+        <Range chksum="279bf847dcff777fa7e14e9d84ba0cbebda7341abe473cb79b55a0cbb3e4e27b"> 1863904-1872634 </Range>
+        <Range chksum="e4c6f516454e52c33a50b8c82e6b464b63210a3a01edb30536fd2bcffda24d94"> 1872640-1876209 </Range>
+        <Range chksum="5faa54d470a87c68725f9488fc856e4b7a056ebdc8e4b18394089797c73f2372"> 1884416-1887195 </Range>
+        <Range chksum="7cb62bf17fe7afbef896aa6baa8698ae39d2a69c789bc5e288f792c48ca0e951"> 1933568-1933569 </Range>
+        <Range chksum="7885e33427a9fb9e57729762a523be70a48a3402eafa56cbd948f214e572d7e0"> 1999104-1999105 </Range>
+        <Range chksum="078d82dae2e867e7ef11c4c89f301324bfb1d3949aacf5bd80b9578776346694"> 2162944-2162969 </Range>
+        <Range chksum="03cea61da37756bdd77b51a87383df3e00e8106f3002b059ac52fd67839f4cd4"> 2162976-2167587 </Range>
+        <Range chksum="368e150cb24ab9e559f6297a08e0249279ce8c71af8ceca1cc8abe91a42b6e05"> 2171168-2175813 </Range>
+        <Range chksum="5e32220077e305607fbf954005ed4db422f0f7099390d8062c001adb506d9c66"> 2195712-2566397 </Range>
+        <Range chksum="0de4050b1969778708f0b6bcc6960e5ac389c3ed42b3b73be5d03571e58db18d"> 2566399-2571221 </Range>
+        <Range chksum="f54a044a3eb055daf824128990575bcc7d0f0b070843b80d0a18506dbac99d5b"> 2571232-2571503 </Range>
+        <Range chksum="47bd8e968ac91464ed647cfd5b71718107f1f62b514c57f07223130d7657af08"> 2571520-2573043 </Range>
+        <Range chksum="ea19e5390be466282eee5e93c8a6e4e6d4a3930f4c64055bd92e95422deb6e89"> 2573056-2574579 </Range>
+        <Range chksum="5cfbb76c4198ccc1549124a5638e3ebe0e0de391d8d87bc8da050d0e1ee8c308"> 2574592-2578163 </Range>
+        <Range chksum="fac48b9949b30822caca10c6aaaeec82e73cd2888e7e5ab4432c47cd4b10659a"> 2578176-2579827 </Range>
+        <Range chksum="2f25863c65d5b83afec250815d5fa1f9d49367a177f906bba884d85e50f45b9a"> 2579840-2579932 </Range>
+        <Range chksum="84a8507de561b99cf456e00aeca65f044d279085e00521dc885adf02c31d5980"> 2579936-2580090 </Range>
+        <Range chksum="f3b36ad4b948b52d8134e29ed26256471423bdfe5b6a3fff35402007ecb2ddac"> 2580096-2580114 </Range>
+        <Range chksum="3019796e41c1b7e2314433396ec9661f82c3a621a9c2d3138e93054c367e962a"> 2580128-2582270 </Range>
+        <Range chksum="8bc63e27e483cc490a6ab27236dbbc858a94c272b73157c76622322c5686c5bd"> 2582272-2583294 </Range>
+        <Range chksum="c2d8cc32b480d120e9b638430b813c6d988885171c092c2e6928caa60ef2f108"> 2583296-2584312 </Range>
+        <Range chksum="c8f0c592063c79ab7f259b01f505e3fb1360a6c4d4af736c4da6d2014d8aca58"> 2584320-2587442 </Range>
+        <Range chksum="c89a647fbf3f94579a82360d4a4a10908ceb02de9ed7a202c0bd7bbb21b7dcc4"> 2587456-2587868 </Range>
+        <Range chksum="c1878c56be7a7d53dd6909374a10fb78dd291bcf64d38700e9c60e4455850e4d"> 2587872-2591481 </Range>
+        <Range chksum="e256a6ffd56d3bca93957d01d45e09bc427dfb70ccd08f887c62b2066d8888d4"> 2591488-2595571 </Range>
+        <Range chksum="51e21f7a6701c4de18d6e35467daae972277e3a6c3146d93bbdcc16b8d80e506"> 2595584-2599157 </Range>
+        <Range chksum="f96cb822534383c5018625b8fa9bffed126d02b636ca6fc34d43964b4f2541ba"> 2599168-2602231 </Range>
+        <Range chksum="575d4caaaa95f2884b00d9d98934cb174e3caa2cf181ab372f1d3674bd69698e"> 2602240-2604797 </Range>
+        <Range chksum="0b12af5ccc4434ea554a349a12a8ccc89828233a84f48b3f9b061f70b0ced0b8"> 2604800-2606321 </Range>
+        <Range chksum="11912d1f55970ee331324bb81000825af983fdb9428dbdc0105ddf7c3a4841df"> 2606336-2607334 </Range>
+        <Range chksum="949abdb36e0707c6b18894f7ab30d200166195ce50d14d17af4c78c474bc317e"> 2607360-2609391 </Range>
+        <Range chksum="b2a3f35fee66a226583058f3dc4b9ef49e366775b1f6d79a782d6e93dee5a260"> 2609408-2611959 </Range>
+        <Range chksum="d3914a3af98e4d8588bd2ae4030d563fc005e05e87ebd9120c47dc8e761839e8"> 2611968-2617534 </Range>
+        <Range chksum="08ee08b0344d93b6f2d5bc6031938349b557f049f9843a19757f476e588fb224"> 2617536-2623737 </Range>
+        <Range chksum="a9f954cb2b1f2c14d6c903092d306b0fb082f3177cd9ef8f00c4fdf1b8c82ffa"> 2623740-2638071 </Range>
+        <Range chksum="94aa2e3710ad82ffa5ed945a3933f0d7ab2e038eb8c442895c40b85e4d3bf18a"> 2638080-2644222 </Range>
+        <Range chksum="4cedca09a690c6f88c8cee4fa38c4fb00cd887d99dfda046983b4be54ce51b33"> 2644224-2656508 </Range>
+        <Range chksum="ae670fe853eda40827b502184588f2a4f584540961abbd25dad6edb47fc7611d"> 2656512-2679013 </Range>
+        <Range chksum="db4978a7568a864292e4806c37c32e7b0f18c859485861a71ac4af0f45d0522a"> 2679040-2681077 </Range>
+        <Range chksum="9a5f7d3c6014e91c20bc866ed0898db39dc029fa29615326cc4cee3ca0573c4c"> 2681088-2687228 </Range>
+        <Range chksum="e682872bb120f7ee939afd858cb91c93f81c3815b58079b33bf43b4c1fc1ef9f"> 2687232-2687246 </Range>
+        <Range chksum="15cd42ed8f78475f5dca9c8f33fe1d8f421ffe82f897222fb2b894a7baef19cb"> 2687260-2687679 </Range>
+        <Range chksum="24ea5e26ace7834b517a479398293b8afa801324bf500bca51028ef412f5cf7e"> 2694428-2703607 </Range>
+        <Range chksum="ce0e3e2e74f4db76337f4d43f87595ef12511eb7c6ee31b61a65ab51641830ca"> 2703616-2719986 </Range>
+        <Range chksum="7079a8038fb50e1894ff5b6f671eee830c9b7e58f02f9e0710f203255174f259"> 2720000-2720001 </Range>
+        <Range chksum="766f9f8d7bd552411174f7d40513ac660be04076572324df46f227adacca872d"> 2720993-3145727 </Range>
+    </BlockMap>
+</bmap>
