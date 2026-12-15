@@ -1,14 +1,16 @@
-- name: BeagleBone AI-64 Debian 13 v7.3.x-k3 IoT 2026-11-24
+- name: BeagleBone AI-64 Debian 13 v7.3.x-k3 IoT 2026-12-15
   description: Debian 13 (Trixie) with no desktop environment for BeagleBone AI-64 based on TI TDA4VM processor running linux 7.3.
   icon: https://media.githubusercontent.com/media/beagleboard/bb-imager-rs/refs/heads/main/assets/os/debian.png
-  url: https://files.beagle.cc/file/beagleboard-public-2021/images/bbai64-debian-13.8-iot-v7.3-k3-arm64-2026-11-24-10gb.img.xz
-  bmap: https://raw.githubusercontent.com/beagleboard/distros/refs/heads/main/bmap-temp/bbai64-debian-13.8-iot-v7.3-k3-arm64-2026-11-24-10gb.bmap
-  sbom: https://raw.githubusercontent.com/beagleboard/sbom-archive/refs/heads/main/sbom/bbai64-debian-13.8-iot-v7.3-k3-arm64-2026-11-24-10gb.syft.spdx.json.xz
+  url: https://files.beagle.cc/file/beagleboard-public-2021/images/bbai64-debian-13.8-iot-v7.3-k3-arm64-2026-12-15-10gb.img.xz
+  bmap: https://raw.githubusercontent.com/beagleboard/distros/refs/heads/main/bmap-temp/bbai64-debian-13.8-iot-v7.3-k3-arm64-2026-12-15-10gb.bmap
+  sbom: https://raw.githubusercontent.com/beagleboard/sbom-archive/refs/heads/main/sbom/bbai64-debian-13.8-iot-v7.3-k3-arm64-2026-12-15-10gb.syft.spdx.json.xz
+  spdx-json: https://raw.githubusercontent.com/beagleboard/beagle-spdx-json-2026/refs/heads/main/2026-12-15/bbai64-debian-13.8-iot-v7.3-k3-arm64-2026-12-15-10gb.syft.spdx.json.xz
+  cyclonedx-json: https://raw.githubusercontent.com/beagleboard/beagle-cdx-json-2026/refs/heads/main/2026-12-15/bbai64-debian-13.8-iot-v7.3-k3-arm64-2026-12-15-10gb.syft.cdx.json.xz
   extract_size: 10737418240
-  extract_sha256: 128d3f2830686e6fbd5f2c6da58eb30c9503fb03b3bebb4bd4cb1916f54d1d7a
-  image_download_size: 1217688800
-  image_download_sha256: 5aa14df9bc8e61ae2a9b582ff0b00b9f3b362a31e9cfcd153863ef565fd90855
-  release_date: '2026-11-24'
+  extract_sha256: e0634c0a9cf61b8d6ce3c69fea4a680a46f18731df219cf8951b8db2dd5a68a7
+  image_download_size: 1258933784
+  image_download_sha256: 7a116c0557cbff412b0474cbb854eadafb20d4ef20cd099b4962b6d937b0c78d
+  release_date: '2026-12-15'
   init_format: sysconf
   devices:
     - beagle-tda4vm
