@@ -4,8 +4,9 @@
   url: https://files.beagle.cc/file/beagleboard-public-2021/images/am335x-debian-13.8-xfce-v6.18-armhf-2026-12-15-12gb.img.xz
   bmap: https://raw.githubusercontent.com/beagleboard/distros/refs/heads/main/bmap-temp/am335x-debian-13.8-xfce-v6.18-armhf-2026-12-15-12gb.bmap
   sbom: https://raw.githubusercontent.com/beagleboard/sbom-archive/refs/heads/main/sbom/am335x-debian-13.8-xfce-v6.18-armhf-2026-12-15-12gb.syft.spdx.json.xz
-  spdx-json: https://raw.githubusercontent.com/beagleboard/beagle-spdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-13.8-xfce-v6.18-armhf-2026-12-15-12gb.syft.spdx.json.xz
-  cyclonedx-json: https://raw.githubusercontent.com/beagleboard/beagle-cdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-13.8-xfce-v6.18-armhf-2026-12-15-12gb.syft.cdx.json.xz
+  sboms:
+    spdx-json: https://raw.githubusercontent.com/beagleboard/beagle-spdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-13.8-xfce-v6.18-armhf-2026-12-15-12gb.syft.spdx.json.xz
+    cyclonedx-json: https://raw.githubusercontent.com/beagleboard/beagle-cdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-13.8-xfce-v6.18-armhf-2026-12-15-12gb.syft.cdx.json.xz
   extract_size: 12884901888
   extract_sha256: 69be57f82dd07bafcd6ba211e9bf447b592038f419781be7e3f7bce327cb875f
   image_download_size: 885424176
