@@ -257,8 +257,10 @@
       "url": "https://files.beagle.cc/file/beagleboard-public-2021/images/am335x-debian-13.8-xfce-v7.3-armhf-2026-12-15-12gb.img.xz",
       "bmap": "https://raw.githubusercontent.com/beagleboard/distros/refs/heads/main/bmap-temp/am335x-debian-13.8-xfce-v7.3-armhf-2026-12-15-12gb.bmap",
       "sbom": "https://raw.githubusercontent.com/beagleboard/sbom-archive/refs/heads/main/sbom/am335x-debian-13.8-xfce-v7.3-armhf-2026-12-15-12gb.syft.spdx.json.xz",
-      "spdx-json": "https://raw.githubusercontent.com/beagleboard/beagle-spdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-13.8-xfce-v7.3-armhf-2026-12-15-12gb.syft.spdx.json.xz",
-      "cyclonedx-json": "https://raw.githubusercontent.com/beagleboard/beagle-cdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-13.8-xfce-v7.3-armhf-2026-12-15-12gb.syft.cdx.json.xz",
+      "sboms": {
+        "spdx-json": "https://raw.githubusercontent.com/beagleboard/beagle-spdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-13.8-xfce-v7.3-armhf-2026-12-15-12gb.syft.spdx.json.xz",
+        "cyclonedx-json": "https://raw.githubusercontent.com/beagleboard/beagle-cdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-13.8-xfce-v7.3-armhf-2026-12-15-12gb.syft.cdx.json.xz"
+      },
       "extract_size": 12884901888,
       "extract_sha256": "91fc4d0fda76ffb8f0ef256ab8c89d3138c2694f0d2ae1218399466a4b43ee8b",
       "image_download_size": 886623704,
@@ -277,8 +279,10 @@
       "url": "https://files.beagle.cc/file/beagleboard-public-2021/images/am335x-debian-13.8-base-v7.3-armhf-2026-12-15-4gb.img.xz",
       "bmap": "https://raw.githubusercontent.com/beagleboard/distros/refs/heads/main/bmap-temp/am335x-debian-13.8-base-v7.3-armhf-2026-12-15-4gb.bmap",
       "sbom": "https://raw.githubusercontent.com/beagleboard/sbom-archive/refs/heads/main/sbom/am335x-debian-13.8-base-v7.3-armhf-2026-12-15-4gb.syft.spdx.json.xz",
-      "spdx-json": "https://raw.githubusercontent.com/beagleboard/beagle-spdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-13.8-base-v7.3-armhf-2026-12-15-4gb.syft.spdx.json.xz",
-      "cyclonedx-json": "https://raw.githubusercontent.com/beagleboard/beagle-cdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-13.8-base-v7.3-armhf-2026-12-15-4gb.syft.cdx.json.xz",
+      "sboms": {
+        "spdx-json": "https://raw.githubusercontent.com/beagleboard/beagle-spdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-13.8-base-v7.3-armhf-2026-12-15-4gb.syft.spdx.json.xz",
+        "cyclonedx-json": "https://raw.githubusercontent.com/beagleboard/beagle-cdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-13.8-base-v7.3-armhf-2026-12-15-4gb.syft.cdx.json.xz"
+      },
       "extract_size": 3774873600,
       "extract_sha256": "b92857198e18b49bd05026de255e1f1604b8642f15614478365d7d1abb273e78",
       "image_download_size": 437478144,
@@ -402,8 +406,10 @@
           "url": "https://files.beagle.cc/file/beagleboard-public-2021/images/am335x-debian-13.8-xfce-v6.18-armhf-2026-12-15-12gb.img.xz",
           "bmap": "https://raw.githubusercontent.com/beagleboard/distros/refs/heads/main/bmap-temp/am335x-debian-13.8-xfce-v6.18-armhf-2026-12-15-12gb.bmap",
           "sbom": "https://raw.githubusercontent.com/beagleboard/sbom-archive/refs/heads/main/sbom/am335x-debian-13.8-xfce-v6.18-armhf-2026-12-15-12gb.syft.spdx.json.xz",
-          "spdx-json": "https://raw.githubusercontent.com/beagleboard/beagle-spdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-13.8-xfce-v6.18-armhf-2026-12-15-12gb.syft.spdx.json.xz",
-          "cyclonedx-json": "https://raw.githubusercontent.com/beagleboard/beagle-cdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-13.8-xfce-v6.18-armhf-2026-12-15-12gb.syft.cdx.json.xz",
+          "sboms": {
+            "spdx-json": "https://raw.githubusercontent.com/beagleboard/beagle-spdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-13.8-xfce-v6.18-armhf-2026-12-15-12gb.syft.spdx.json.xz",
+            "cyclonedx-json": "https://raw.githubusercontent.com/beagleboard/beagle-cdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-13.8-xfce-v6.18-armhf-2026-12-15-12gb.syft.cdx.json.xz"
+          },
           "extract_size": 12884901888,
           "extract_sha256": "69be57f82dd07bafcd6ba211e9bf447b592038f419781be7e3f7bce327cb875f",
           "image_download_size": 885424176,
@@ -422,8 +428,10 @@
           "url": "https://files.beagle.cc/file/beagleboard-public-2021/images/am335x-debian-13.8-base-v6.18-armhf-2026-12-15-4gb.img.xz",
           "bmap": "https://raw.githubusercontent.com/beagleboard/distros/refs/heads/main/bmap-temp/am335x-debian-13.8-base-v6.18-armhf-2026-12-15-4gb.bmap",
           "sbom": "https://raw.githubusercontent.com/beagleboard/sbom-archive/refs/heads/main/sbom/am335x-debian-13.8-base-v6.18-armhf-2026-12-15-4gb.syft.spdx.json.xz",
-          "spdx-json": "https://raw.githubusercontent.com/beagleboard/beagle-spdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-13.8-base-v6.18-armhf-2026-12-15-4gb.syft.spdx.json.xz",
-          "cyclonedx-json": "https://raw.githubusercontent.com/beagleboard/beagle-cdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-13.8-base-v6.18-armhf-2026-12-15-4gb.syft.cdx.json.xz",
+          "sboms": {
+            "spdx-json": "https://raw.githubusercontent.com/beagleboard/beagle-spdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-13.8-base-v6.18-armhf-2026-12-15-4gb.syft.spdx.json.xz",
+            "cyclonedx-json": "https://raw.githubusercontent.com/beagleboard/beagle-cdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-13.8-base-v6.18-armhf-2026-12-15-4gb.syft.cdx.json.xz"
+          },
           "extract_size": 3774873600,
           "extract_sha256": "c715ded03a0fea4fbc32a52c28b079088e5daafdd8c6eac618afcd13baea7e28",
           "image_download_size": 433941504,
@@ -442,8 +450,10 @@
           "url": "https://files.beagle.cc/file/beagleboard-public-2021/images/am335x-debian-13.8-base-v6.12-armhf-2026-12-15-4gb.img.xz",
           "bmap": "https://raw.githubusercontent.com/beagleboard/distros/refs/heads/main/bmap-temp/am335x-debian-13.8-base-v6.12-armhf-2026-12-15-4gb.bmap",
           "sbom": "https://raw.githubusercontent.com/beagleboard/sbom-archive/refs/heads/main/sbom/am335x-debian-13.8-base-v6.12-armhf-2026-12-15-4gb.syft.spdx.json.xz",
-          "spdx-json": "https://raw.githubusercontent.com/beagleboard/beagle-spdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-13.8-base-v6.12-armhf-2026-12-15-4gb.syft.spdx.json.xz",
-          "cyclonedx-json": "https://raw.githubusercontent.com/beagleboard/beagle-cdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-13.8-base-v6.12-armhf-2026-12-15-4gb.syft.cdx.json.xz",
+          "sboms": {
+            "spdx-json": "https://raw.githubusercontent.com/beagleboard/beagle-spdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-13.8-base-v6.12-armhf-2026-12-15-4gb.syft.spdx.json.xz",
+            "cyclonedx-json": "https://raw.githubusercontent.com/beagleboard/beagle-cdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-13.8-base-v6.12-armhf-2026-12-15-4gb.syft.cdx.json.xz"
+          },
           "extract_size": 3774873600,
           "extract_sha256": "b4b056be49a5190aea89248dff7c00b3f82d80e56786f4d0ac1cf98584320489",
           "image_download_size": 421247824,
@@ -469,8 +479,10 @@
           "url": "https://files.beagle.cc/file/beagleboard-public-2021/images/am335x-debian-12.15-base-v5.10-ti-armhf-2026-12-15-4gb.img.xz",
           "bmap": "https://raw.githubusercontent.com/beagleboard/distros/refs/heads/main/bmap-temp/am335x-debian-12.15-base-v5.10-ti-armhf-2026-12-15-4gb.bmap",
           "sbom": "https://raw.githubusercontent.com/beagleboard/sbom-archive/refs/heads/main/sbom/am335x-debian-12.15-base-v5.10-ti-armhf-2026-12-15-4gb.syft.spdx.json.xz",
-          "spdx-json": "https://raw.githubusercontent.com/beagleboard/beagle-spdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-12.15-base-v5.10-ti-armhf-2026-12-15-4gb.syft.spdx.json.xz",
-          "cyclonedx-json": "https://raw.githubusercontent.com/beagleboard/beagle-cdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-12.15-base-v5.10-ti-armhf-2026-12-15-4gb.syft.cdx.json.xz",
+          "sboms": {
+            "spdx-json": "https://raw.githubusercontent.com/beagleboard/beagle-spdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-12.15-base-v5.10-ti-armhf-2026-12-15-4gb.syft.spdx.json.xz",
+            "cyclonedx-json": "https://raw.githubusercontent.com/beagleboard/beagle-cdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-12.15-base-v5.10-ti-armhf-2026-12-15-4gb.syft.cdx.json.xz"
+          },
           "extract_size": 3774873600,
           "extract_sha256": "380b8b0caeaea890b3ed0f28c9871165099c0d580da36ce7305acbcdb816e6d4",
           "image_download_size": 371363576,
@@ -489,8 +501,10 @@
           "url": "https://files.beagle.cc/file/beagleboard-public-2021/images/am335x-debian-12.15-base-v6.18-armhf-2026-12-15-4gb.img.xz",
           "bmap": "https://raw.githubusercontent.com/beagleboard/distros/refs/heads/main/bmap-temp/am335x-debian-12.15-base-v6.18-armhf-2026-12-15-4gb.bmap",
           "sbom": "https://raw.githubusercontent.com/beagleboard/sbom-archive/refs/heads/main/sbom/am335x-debian-12.15-base-v6.18-armhf-2026-12-15-4gb.syft.spdx.json.xz",
-          "spdx-json": "https://raw.githubusercontent.com/beagleboard/beagle-spdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-12.15-base-v6.18-armhf-2026-12-15-4gb.syft.spdx.json.xz",
-          "cyclonedx-json": "https://raw.githubusercontent.com/beagleboard/beagle-cdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-12.15-base-v6.18-armhf-2026-12-15-4gb.syft.cdx.json.xz",
+          "sboms": {
+            "spdx-json": "https://raw.githubusercontent.com/beagleboard/beagle-spdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-12.15-base-v6.18-armhf-2026-12-15-4gb.syft.spdx.json.xz",
+            "cyclonedx-json": "https://raw.githubusercontent.com/beagleboard/beagle-cdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-12.15-base-v6.18-armhf-2026-12-15-4gb.syft.cdx.json.xz"
+          },
           "extract_size": 3774873600,
           "extract_sha256": "1a1b0171aa289da14b03705f36b219668850a288e87aa135da6c2e73033df3c5",
           "image_download_size": 384797796,
@@ -509,8 +523,10 @@
           "url": "https://files.beagle.cc/file/beagleboard-public-2021/images/am335x-debian-12.15-base-v6.12-armhf-2026-12-15-4gb.img.xz",
           "bmap": "https://raw.githubusercontent.com/beagleboard/distros/refs/heads/main/bmap-temp/am335x-debian-12.15-base-v6.12-armhf-2026-12-15-4gb.bmap",
           "sbom": "https://raw.githubusercontent.com/beagleboard/sbom-archive/refs/heads/main/sbom/am335x-debian-12.15-base-v6.12-armhf-2026-12-15-4gb.syft.spdx.json.xz",
-          "spdx-json": "https://raw.githubusercontent.com/beagleboard/beagle-spdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-12.15-base-v6.12-armhf-2026-12-15-4gb.syft.spdx.json.xz",
-          "cyclonedx-json": "https://raw.githubusercontent.com/beagleboard/beagle-cdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-12.15-base-v6.12-armhf-2026-12-15-4gb.syft.cdx.json.xz",
+          "sboms": {
+            "spdx-json": "https://raw.githubusercontent.com/beagleboard/beagle-spdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-12.15-base-v6.12-armhf-2026-12-15-4gb.syft.spdx.json.xz",
+            "cyclonedx-json": "https://raw.githubusercontent.com/beagleboard/beagle-cdx-json-2026/refs/heads/main/2026-12-15/am335x-debian-12.15-base-v6.12-armhf-2026-12-15-4gb.syft.cdx.json.xz"
+          },
           "extract_size": 3774873600,
           "extract_sha256": "7e269b4355d83bbcd40ecec30206ac20e829a83f0a473fea1feb89b04a7a1c5a",
           "image_download_size": 382974996,
